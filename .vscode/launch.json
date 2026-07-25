@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Attach (ST-LINK)",
+      "type": "cortex-debug",
+      "request": "attach",
+      "servertype": "stutil",
+      "cwd": "${workspaceFolder}",
+      "executable": "build/crash.elf",
+      "device": "STM32L432KC",
+      "gdbPath": "/usr/bin/gdb-multiarch",
+      "svdFile": "${workspaceFolder}/cortex-m4-scb.svd"
+    }
+  ]
+}
